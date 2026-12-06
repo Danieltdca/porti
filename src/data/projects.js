@@ -54,4 +54,14 @@ export const projects = [
     image: '/projects/projetos.png',
     link: 'https://portifolio-frontend-ten.vercel.app/',
   },
+
+  {
+    num: '07',
+    title: 'Curso de Exatas',
+    type: 'Landing Page',
+    desc: 'Portfólio pessoal para centralizar e apresentar meus projetos voltado a area educacional',
+    tech: ['React', 'Vite', 'JavaScript'],
+    image: '/projects/curso_exatas.png',
+    link: 'https://curso-exatas.vercel.app/',
+  },
 ]
